@@ -4,7 +4,13 @@ An interactive 3D experience built with **Unity 6** where the player explores a 
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/949ddcf6-c7e3-4155-9b8b-1d40714773d1
+[![Space Museum demo](docs/demo-preview.gif)](demo.mp4)
+
+▶️ **[Watch the full demo video (4 min)](demo.mp4)**
+
+<p align="center">
+  <img src="docs/thumb.jpg" alt="Rocket assembly area in the Space Museum" width="720">
+</p>
 
 ---
 
@@ -51,7 +57,8 @@ Assets/
 ├── recipe/            Crafting recipes (ScriptableObjects)
 ├── items/             Museum items & rocket parts
 └── animations/        Character animations
-demo.mp4               Gameplay video
+demo.mp4               Gameplay video (landscape, 4 min)
+docs/                  Demo GIF preview & thumbnail
 certificate/           Unity Essentials certificate
 ```
 
