@@ -4,9 +4,7 @@ An interactive 3D experience built with **Unity 6** where the player explores a 
 
 ## 🎬 Demo
 
-<video src="https://github.com/ayoub-kochtben/unity-project/raw/main/demo.mp4" controls width="100%"></video>
-
-▶️ **[Watch the gameplay video (demo.mp4)](demo.mp4)**
+https://github.com/user-attachments/assets/949ddcf6-c7e3-4155-9b8b-1d40714773d1
 
 ---
 
