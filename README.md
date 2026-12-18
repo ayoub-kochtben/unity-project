@@ -4,7 +4,9 @@ An interactive 3D experience built with **Unity 6** where the player explores a 
 
 ## 🎬 Demo
 
-▶️ **[Watch the gameplay video](docs/demo.mp4)**
+<video src="https://github.com/ayoub-kochtben/unity-project/raw/main/demo.mp4" controls width="100%"></video>
+
+▶️ **[Watch the gameplay video (demo.mp4)](demo.mp4)**
 
 ---
 
@@ -51,7 +53,8 @@ Assets/
 ├── recipe/            Crafting recipes (ScriptableObjects)
 ├── items/             Museum items & rocket parts
 └── animations/        Character animations
-docs/demo.mp4          Gameplay video
+demo.mp4               Gameplay video
+certificate/           Unity Essentials certificate
 ```
 
 ## 🛠️ Tech stack
@@ -65,12 +68,22 @@ docs/demo.mp4          Gameplay video
 1. Install **Unity Hub** and the editor version **6000.3.5f2**.
 2. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/space-museum-unity.git
+   git clone https://github.com/ayoub-kochtben/unity-project.git
    ```
 3. Open the folder in Unity Hub (*Add project from disk*).
 4. Open `Assets/Scenes/MainMenu.unity` and press **Play**.
 
 > **Note:** Large 3D models/textures (space station, planets, characters…) and Unity Asset Store packages are **not included** in this repository because of their size (several GB) and their licenses. Re-import them from their original sources (Unity Asset Store / Sketchfab) if you want to rebuild the full scenes.
+
+## 🏅 Certificate
+
+This project was built while completing the **Unity Essentials** pathway (Unity Learn), certified by **Unity Technologies**.
+
+[![Unity Essentials certificate](certificate/Unity-Essentials-Certificate.png)](https://www.credly.com/go/5gmPEQuD)
+
+- **Issued by:** Unity Technologies
+- **Issued on:** December 18, 2026
+- **Verify:** [credly.com/go/5gmPEQuD](https://www.credly.com/go/5gmPEQuD) · [PDF](certificate/Unity-Essentials-Certificate.pdf)
 
 ## 👤 Author
 
