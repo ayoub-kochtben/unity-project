@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0f1de93c8728514a9b8632b4ac95630, type: 3}
+  m_Name: Speed Boost
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Speed Booster
+  icon: {fileID: 21300000, guid: c65275ef33c300349bed74ba3911df04, type: 3}
+  maxStackSize: 1
+  itemPrefab: {fileID: 9138972728584105595, guid: e1590cb069d3d2144afb315da2ed44a0, type: 3}
+  handItemPrefab: {fileID: 4898862056723599483, guid: 723519230046ed94c86e32151afc21d3, type: 3}
+  description: Fuel canister that gives a temporary rocket speed boost for faster
+    launch
