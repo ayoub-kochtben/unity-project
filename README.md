@@ -80,16 +80,3 @@ certificate/           Unity Essentials certificate
 
 > **Note:** Large 3D models/textures (space station, planets, characters…) and Unity Asset Store packages are **not included** in this repository because of their size (several GB) and their licenses. Re-import them from their original sources (Unity Asset Store / Sketchfab) if you want to rebuild the full scenes.
 
-## 🏅 Certificate
-
-This project was built while completing the **Unity Essentials** pathway (Unity Learn), certified by **Unity Technologies**.
-
-[![Unity Essentials certificate](certificate/Unity-Essentials-Certificate.png)](https://www.credly.com/go/5gmPEQuD)
-
-- **Issued by:** Unity Technologies
-- **Issued on:** December 18, 2026
-- **Verify:** [credly.com/go/5gmPEQuD](https://www.credly.com/go/5gmPEQuD) · [PDF](certificate/Unity-Essentials-Certificate.pdf)
-
-## 👤 Author
-
-**Ayoub Kochtben**
