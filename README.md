@@ -10,13 +10,6 @@ https://github.com/user-attachments/assets/3aeb3351-7475-430e-b7b1-9620e1ba2ec5
 
 > If the player doesn't load, [download the original video (demo.mp4)](demo.mp4).
 
-<p align="center">
-  <img src="docs/demo-preview.gif" alt="Space Museum demo preview" width="720">
-</p>
-
-<p align="center">
-  <img src="docs/thumb.jpg" alt="Rocket assembly area in the Space Museum" width="720">
-</p>
 
 ---
 
