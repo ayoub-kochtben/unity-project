@@ -13,7 +13,8 @@ https://github.com/user-attachments/assets/3aeb3351-7475-430e-b7b1-9620e1ba2ec5
 .
 ---
 
-## ✨ Features
+## ✨ Features.
+
 
 - **Main menu** – Start, Guide and About panels, plus an in-game pause menu (Continue / Switch scene / Quit).
 - **Museum exploration** – first-person movement with mouse look, interactive objects with hover tooltips and descriptions.
